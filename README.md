@@ -2,7 +2,11 @@
 
 ## 🚀 About Me
 
-I'm **17** years old. I'm a **DevOps** and **GoLang** T-shaped developer. I have strong Linux skills — I manage several servers and use it on my PC. I create Chat-bots, Backend-API, as well as other programs in GoLang and Python. I'm a co-owner of the hosting [Qniks Universal](https://qniks.me). You can contact me via Telegram!
+I'm **17** years old. I'm a **DevOps** and **GoLang** T-shaped developer. I have strong Linux skills — I manage several servers and use it on my PC. I create Chat-bots, Backend-API, as well as other programs in GoLang and Python. You can contact me via Telegram!
+
+### My roles in other projects
+- [Qniks Universal](https://qniks.me) - Co-Owner, Developer, DevOps Engeener
+- [Schalker Vanilla](https://schalker.net) - Developer, DevOps Engeener
 
 ## 🔧 Tech Stack  
 
@@ -19,3 +23,6 @@ I'm **17** years old. I'm a **DevOps** and **GoLang** T-shaped developer. I have
 - 💬 Telegram: [@d1manpro](https://t.me/d1manpro)
 - ✉️ Email: [dev@d1man.pro](mailto:dev@d1man.pro)
 - 🌍 Website: [d1man.pro](https://d1man.pro)
+
+## 📊 GitHub Stats
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=d1manpro&layout=compact&theme=dark)
