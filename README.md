@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 
-I'm **17** years old. I'm a **DevOps** and **GoLang** T-shaped developer. I have strong Linux skills — I manage several servers and use it on my PC. I create Chat-bots, Backend-API, as well as other programs in GoLang and Python. You can contact me via Telegram!
+I'm a **DevOps** and **GoLang** T-shaped developer. I have strong Linux skills — I manage several servers and use it on my PC. I create Chat-bots, Backend-API, as well as other programs in GoLang and Python. You can contact me via Telegram!
 
 ### My roles in other projects
 - [Qniks Universal](https://qniks.me) - Co-Owner, Developer, DevOps Engeener
