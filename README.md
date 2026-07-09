@@ -23,6 +23,3 @@ I'm a **DevOps** and **GoLang** T-shaped developer. I have strong Linux skills �
 - 💬 Telegram: [@d1manpro](https://t.me/d1manpro)
 - ✉️ Email: [dev@d1man.pro](mailto:dev@d1man.pro)
 - 🌍 Website: [d1man.pro](https://d1man.pro)
-
-## 📊 GitHub Stats
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=d1manpro&layout=compact&theme=dark)
