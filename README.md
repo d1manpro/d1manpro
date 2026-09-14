@@ -6,7 +6,7 @@ I'm a **DevOps** and **GoLang** T-shaped developer. I have strong Linux skills â
 
 ### My roles in other projects
 - [Ketrix Cloud](https://ketrix.cloud) - Co-Owner, Developer, DevOps Engeener
-- [Schalker Vanilla](https://schalker.net) - Developer, DevOps Engeener
+- [Schalker Vanilla](https://schalker.net) - DevOps Engeener
 
 ## ðŸ”§ Tech Stack  
 
